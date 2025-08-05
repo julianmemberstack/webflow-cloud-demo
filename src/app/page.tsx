@@ -34,10 +34,13 @@ export default function Home() {
               backgroundClip: "text",
             }}
           >
-            Welcome to Webflow Cloud
+            Welcome to Webflow Cloud! 🚀
           </h1>
-          <Block tag="p" className="margin-bottom-24px">
-            This is a simple test using Basic components with enhanced styling.
+          <Block tag="p" className="margin-bottom-24px" style={{ fontSize: "1.2rem", lineHeight: "1.6" }}>
+            Why don't programmers like nature? 🌳
+          </Block>
+          <Block tag="p" className="margin-bottom-24px" style={{ fontSize: "1.1rem", fontStyle: "italic", color: "#666" }}>
+            It has too many bugs! 🐛
           </Block>
           <div style={{ marginTop: "12px" }}>
             <Link
